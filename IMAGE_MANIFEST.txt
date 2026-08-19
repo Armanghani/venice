@@ -1,0 +1,28 @@
+VENICE V6 — IMAGE / MEDIA MANIFEST
+
+LANDING
+- assets/venice-hero.mp4 — landing hero video
+- assets/hero-poster.jpg — optional video poster/fallback
+
+PAGE HEROES
+- assets/project-hero.jpg — Residences / Project hero
+- assets/studio-hero.jpg — Studio hero
+- assets/one-bedroom-hero.jpg — 1 + 1 hero
+- assets/two-bedroom-hero.jpg — 2 + 1 hero
+- assets/penthouse-hero.jpg — Hotel & Penthouse hero
+- assets/pool-hero.jpg — Pools hero
+- assets/spa-hero.jpg — Spa hero
+- assets/dining-hero.jpg — Dining hero
+- assets/family-hero.jpg — Family & Sport hero
+- assets/shopping-hero.jpg — Shopping hero
+- assets/magazine-hero.jpg — Magazine hero
+- assets/contact-hero.jpg — Contact hero
+
+MAGAZINE CARDS
+- assets/magazine-catalog.jpg — Catalog card only
+- assets/magazine-presentation.jpg — Venice Presentation card only
+- assets/catalog.pdf — Catalog download
+- assets/venice-presentation.pdf — Venice Presentation download
+
+NOTE
+All image/video paths are relative to ./assets/. Replace the media files with final branded assets without changing the HTML/CSS.
